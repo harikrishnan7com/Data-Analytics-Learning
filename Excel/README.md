@@ -1,0 +1,25 @@
+# Excel Learning
+
+Topics
+1.AGG_ARITHMATIC
+  SUM 
+  COUNT
+  COUNTA
+  AVERAGE
+  MIN
+  MAX
+2.AGG_CONDITIONAL
+  SUMIF
+  SUMIFS
+  AVERAGEIF
+  COUNTIF
+  COUNTIFS
+  IF
+  IFS
+3.CONDITIONAL
+  >,<,<=,>=,=, <>,!=
+4. LOGICAL 
+  AND
+  OR 
+  NOT
+  
